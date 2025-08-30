@@ -1,0 +1,35 @@
+[
+  {
+    "Id": "4754dc2e-ecc8-4667-9795-98ef8fdd7548",
+    "Title": "iPhone 14",
+    "Description": "128GB",
+    "Category": "Electronics",
+    "Price": 4000,
+    "PhoneNumber": "",
+    "Location": null,
+    "CreatedBy": "shimiadmin",
+    "CreatedAt": "2025-08-30T19:54:19.9882368Z"
+  },
+  {
+    "Id": "d8ea7df4-1fd3-413c-8a30-c9d4b3e787a1",
+    "Title": "אופני הרים",
+    "Description": "משומש כמו חדש",
+    "Category": "Sports",
+    "Price": 1500,
+    "PhoneNumber": "",
+    "Location": null,
+    "CreatedBy": "shimiadmin",
+    "CreatedAt": "2025-08-30T19:58:36.2668657Z"
+  },
+  {
+    "Id": "74e1622f-9284-4fad-8001-d7ec98bd8c15",
+    "Title": "סט משקולות מלא",
+    "Description": "סט משקולות מתכווננות מ-2.5 ק\"ג עד 25 ק\"ג, מושלם לאימון ביתי.",
+    "Category": "Sports",
+    "Price": 450,
+    "PhoneNumber": "",
+    "Location": null,
+    "CreatedBy": "shimiadmin",
+    "CreatedAt": "2025-08-30T20:14:24.8757255Z"
+  }
+]
